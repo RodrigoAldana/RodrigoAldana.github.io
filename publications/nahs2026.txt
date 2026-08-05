@@ -1,0 +1,13 @@
+@article{nahs2026,
+title = {Super-twisting over networks: A Lyapunov approach for distributed differentiation},
+journal = {Nonlinear Analysis: Hybrid Systems},
+volume = {61},
+pages = {101738},
+year = {2026},
+issn = {1751-570X},
+doi = {https://doi.org/10.1016/j.nahs.2026.101738},
+url = {https://www.sciencedirect.com/science/article/pii/S1751570X26000646},
+author = {Rodrigo Aldana-López and Irene Pérez-Salesa and David Gómez-Gutiérrez and Rosario Aragüés and Carlos Sagüés},
+keywords = {Networked systems, Event-triggered hybrid system, Multi-agent systems, Sensor networks},
+abstract = {We study distributed differentiation, where agents in a networked system estimate the average of local time-varying signals and their derivatives under mild assumptions on the agents’ signals and their first and second derivatives. Existing sliding-mode methods provide only local stability guarantees and lack systematic gain selection. By isolating the structural features shared with the super-twisting algorithm and encoding them into an abstract model, we construct a Lyapunov function that enables systematic gain design and proves global finite-time convergence to consensus for the distributed differentiator. Building on this framework, we develop an event-triggered implementation using time-varying and state-dependent threshold rules, and derive minimum inter-event time guarantees and accuracy bounds that quantify the trade-off between estimation accuracy and communication effort for the networked system.}
+}
