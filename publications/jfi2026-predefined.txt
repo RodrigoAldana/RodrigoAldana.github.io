@@ -1,0 +1,7 @@
+@article{jfi2026-predefined,
+  author = {Rodrigo Aldana-López and M. Defoort and Juan Diego Sánchez-Torres and D. Gómez-Gutiérrez},
+  title = {{Predefined convergence-time guarantees in control and estimation: Autonomous, non-autonomous, and decentralized methods}},
+  journal = {Journal of the Franklin Institute},
+  year = {2026},
+  note = {Accepted for publication}
+}

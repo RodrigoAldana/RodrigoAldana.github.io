@@ -1,0 +1,6 @@
+@inproceedings{cdc2026-idleness,
+  author = {I. Perez-Salesa and Rodrigo Aldana-López and C. Sagüés},
+  title = {{Exploiting Idleness in Event-Triggered Perception}},
+  booktitle = {65th IEEE Conference on Decision and Control (CDC)},
+  year = {2026}
+}

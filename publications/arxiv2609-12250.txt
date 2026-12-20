@@ -1,0 +1,8 @@
+@article{arxiv2609-12250,
+  author = {Rodrigo Aldana-López},
+  title = {{Abstract homogeneous chains: a Lyapunov framework for high-order sliding modes in multi-agent systems}},
+  journal = {arXiv preprint arXiv:2609.12250},
+  year = {2026},
+  eprint = {2609.12250},
+  archivePrefix = {arXiv}
+}

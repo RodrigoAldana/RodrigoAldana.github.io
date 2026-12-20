@@ -1,0 +1,7 @@
+@article{network2026-gfsk,
+  author = {Rodrigo Aldana-López and O. Longoria-Gandara and J. Valencia-Velasco and J. Vázquez-Castillo and L. Pizano-Escalante},
+  title = {{A Linear GFSK Receiver for Bluetooth Low Energy Robust to Modulation Index Mismatch}},
+  journal = {Network},
+  year = {2026},
+  note = {Accepted for publication}
+}

@@ -1,0 +1,11 @@
+@article{nahs2026-hierarchical,
+  author = {A. Méndez-Castillo and Rodrigo Aldana-López and A. Ramírez-Treviño and R. Aragüés and D. Gómez-Gutiérrez},
+  title = {{Hierarchical parameter estimation for distributed networked systems: A dynamic consensus approach}},
+  journal = {Nonlinear Analysis: Hybrid Systems},
+  volume = {61},
+  pages = {101730},
+  year = {2026},
+  doi = {10.1016/j.nahs.2026.101730},
+  eprint = {2602.14765},
+  archivePrefix = {arXiv}
+}

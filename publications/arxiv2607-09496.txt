@@ -1,0 +1,8 @@
+@article{arxiv2607-09496,
+  author = {A. Méndez-Castillo and I. Perez-Salesa and Rodrigo Aldana-López and A. Ramírez-Treviño and R. Aragüés},
+  title = {{Event-triggered parameter estimator for sensor fusion}},
+  journal = {arXiv preprint arXiv:2607.09496},
+  year = {2026},
+  eprint = {2607.09496},
+  archivePrefix = {arXiv}
+}

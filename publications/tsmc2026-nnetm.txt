@@ -1,0 +1,9 @@
+@article{tsmc2026-nnetm,
+  author = {I. Perez-Salesa and Rodrigo Aldana-López and C. Sagüés},
+  title = {{NN-ETM: Enabling safe neural network-based event-triggering mechanisms for consensus problems}},
+  journal = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  year = {2026},
+  doi = {10.1109/TSMC.2026.3740259},
+  eprint = {2403.12567},
+  archivePrefix = {arXiv}
+}

@@ -1,0 +1,9 @@
+@article{nahs2026-sampling,
+  author = {I. Perez-Salesa and Rodrigo Aldana-López and C. Sagüés},
+  title = {{Distributed state estimation with event-triggered measurement sampling}},
+  journal = {Nonlinear Analysis: Hybrid Systems},
+  volume = {62},
+  pages = {101768},
+  year = {2026},
+  doi = {10.1016/j.nahs.2026.101768}
+}

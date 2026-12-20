@@ -1,0 +1,12 @@
+@article{tac2026-phs,
+  author = {Rodrigo Aldana-López and A. Macchelli and G. Notarstefano and R. Aragüés and C. Sagüés},
+  title = {{Toward Step-Size-Free Distributed Optimization: A Port-Hamiltonian Approach}},
+  journal = {IEEE Transactions on Automatic Control},
+  volume = {71},
+  number = {10},
+  pages = {6432--6446},
+  year = {2026},
+  doi = {10.1109/TAC.2026.3687481},
+  eprint = {2404.13529},
+  archivePrefix = {arXiv}
+}

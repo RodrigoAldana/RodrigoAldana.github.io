@@ -1,0 +1,8 @@
+@article{arxiv2510-18712,
+  author = {I. Perez-Salesa and Rodrigo Aldana-López and C. Sagüés},
+  title = {{A Note on Optimal Distributed State Estimation for Linear Time-Varying Systems}},
+  journal = {arXiv preprint arXiv:2510.18712},
+  year = {2025},
+  eprint = {2510.18712},
+  archivePrefix = {arXiv}
+}

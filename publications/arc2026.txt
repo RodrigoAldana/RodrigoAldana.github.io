@@ -1,0 +1,9 @@
+@article{arc2026,
+  author = {Rodrigo Aldana-López and I. Perez-Salesa and R. Aragüés and C. Sagüés and D. Gómez-Gutiérrez},
+  title = {{Distributed differentiation and exact dynamic average consensus: High-order sliding modes over networks}},
+  journal = {Annual Reviews in Control},
+  volume = {62},
+  pages = {101074},
+  year = {2026},
+  doi = {10.1016/j.arcontrol.2026.101074}
+}

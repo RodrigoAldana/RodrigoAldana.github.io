@@ -1,0 +1,6 @@
+@book{sime2026,
+  editor = {Ramírez Laboreo, Édgar and Rodrigo Aldana-López and Moya Lasheras, Eduardo},
+  title = {{Libro de Actas del II Simposio Conjunto de los Grupos Temáticos de CEA de Ingeniería de Control, de Modelado, Simulación y Optimización, y de Educación en Automática (SIME 2026)}},
+  publisher = {Universidad de Zaragoza},
+  year = {2026}
+}
