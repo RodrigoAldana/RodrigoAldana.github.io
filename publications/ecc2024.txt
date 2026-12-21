@@ -1,0 +1,8 @@
+@INPROCEEDINGS{10591002,
+  author={Perez-Salesa, Irene and Aldana-López, Rodrigo and Sagüés, Carlos},
+  booktitle={2024 European Control Conference (ECC)},
+  title={Event-Triggered Distributed State Estimation Based on Asymptotic Kalman-Bucy Filter},
+  year={2024},
+  pages={731--736},
+  doi={10.23919/ECC64448.2024.10591002}
+}

@@ -1,0 +1,8 @@
+@INPROCEEDINGS{10886316,
+  author={Aranda, Miguel and Aldana-López, Rodrigo and Moya-Lasheras, Eduardo and Aragüés, Rosario and Sagüés, Carlos},
+  booktitle={2024 IEEE 63rd Conference on Decision and Control (CDC)},
+  title={Distributed Formation Control for Unicycle Agents Using Fourier Descriptors},
+  year={2024},
+  pages={6199--6205},
+  doi={10.1109/CDC56724.2024.10886316}
+}
