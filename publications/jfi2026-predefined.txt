@@ -3,5 +3,5 @@
   title = {{Predefined convergence-time guarantees in control and estimation: Autonomous, non-autonomous, and decentralized methods}},
   journal = {Journal of the Franklin Institute},
   year = {2026},
-  note = {Accepted for publication}
+  doi = {10.1016/j.jfranklin.2026.109350}
 }
