@@ -3,5 +3,8 @@
   title = {{A Linear GFSK Receiver for Bluetooth Low Energy Robust to Modulation Index Mismatch}},
   journal = {Network},
   year = {2026},
-  note = {Accepted for publication}
+  volume = {6},
+  number = {4},
+  pages = {120},
+  doi = {10.3390/network6040120}
 }
